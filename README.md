@@ -4,8 +4,8 @@ A beautiful and interactive web application that helps you discover cute restaur
 
 ## 🎯 Live Demo
 
-**🌍 [Visit the Live App](https://your-vercel-url-here.vercel.app)**
-*Replace with your actual Vercel deployment URL*
+**🌍 [Visit the Live App](https://cafe-map-rust.vercel.app/)**
+
 
 ## ✨ Features
 
